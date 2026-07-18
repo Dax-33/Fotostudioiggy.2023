@@ -2,7 +2,6 @@
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 const navOverlay = document.getElementById('navOverlay');
-const navClose = document.getElementById('navClose');
 
 function openMenu() {
   navToggle.classList.add('active');
@@ -27,7 +26,6 @@ navToggle.addEventListener('click', () => {
   }
 });
 
-navClose.addEventListener('click', closeMenu);
 navOverlay.addEventListener('click', closeMenu);
 
 navLinks.querySelectorAll('a').forEach(link => {
